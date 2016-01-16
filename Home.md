@@ -9,5 +9,4 @@ Blueprint is, as the name suggest, a blueprint for your SASS and Grunt projects.
 
 Install [Node.js](https://nodejs.org/) and [Grunt](http://gruntjs.com/)
 
-Launch terminal (or the command line) and run the following command on the project directory:
-`npm install`
+Launch terminal (or the command line) and run the `nam install` command on the project directory.
