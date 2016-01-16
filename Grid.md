@@ -1,4 +1,4 @@
-`Test`
+```
 // Input
 .wrap
     @include row
@@ -25,4 +25,5 @@
   width: 66.6666666667%;
   padding-left: 0.5rem;
   padding-right: 0.5rem;
-}`
+}
+```
