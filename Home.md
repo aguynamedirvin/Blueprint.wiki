@@ -1,4 +1,5 @@
 ## Welcome to the Blueprint wiki!
+A blueprint for your Grunt and SASSy projects.
 
 
 ### What is Blueprint?
